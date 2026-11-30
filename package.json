@@ -64,7 +64,7 @@
     "@types/react-css-transition-replace/@types/react": "^16.14.62"
   },
   "dependencies": {
-    "diffest": "link:../diffest",
+    "diffest": "link:../diffest/packages/diffest",
     "@azure/storage-blob": "^12.25.0",
     "@primer/octicons": "^19.28.1",
     "@types/which": "^3.0.4",

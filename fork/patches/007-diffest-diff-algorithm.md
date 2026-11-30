@@ -29,7 +29,8 @@ cannot read gets the plain git diff, with no message.
 ## Prerequisites
 
 - A sibling `../diffest` checkout, built with `bun run build`.
-  Root `package.json` depends on it as `"diffest": "link:../diffest"`,
+  Root `package.json` depends on its library package as
+  `"diffest": "link:../diffest/packages/diffest"`,
   so the repo does not install without it. **Webpack reads `lib/`, not `src/`**:
   after an edit to the algorithm, run `bun run build` again, or Desktop keeps the
   old behaviour.
